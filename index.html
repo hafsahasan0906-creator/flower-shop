@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>flower shop</title>
+  <link rel="stylesheet" href="/css/style.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+ 
+</head>
+<body>
+  <header class="header">
+    <input type="checkbox" name="" id="toggler">
+    <label for="toggler" class="fas fa-bars"></label>
+    
+    <a href="#" class="logo">flower<span>.</span></a>
+    
+    <nav class="navbar">
+      <a href="#home">home</a>
+      <a href="#about">about</a>
+      <a href="#products">products</a>
+      <a href="#contacts">contacts</a>
+    </nav>
+
+    <div  class="icons">
+      <a href="#" class="fas fa-heart"></a>
+      <a href="#" class="fas fa-shopping-cart"></a>
+      <a href="#" class="fas fa-user"></a>
+    </div>
+  </header>
+  <!--home section-->
+
+  <section class="home" id="home">
+
+    <div class="content">
+      <h3>fresh flower</h3>
+      <span>natural & beautiful flowers</span>
+      <p>
+        Bring beauty and happiness into your home with our fresh, colorful flowers. 
+        Perfect for birthdays,
+         gifts and special moments.
+      </p>
+        <a href="#" class="btn">shop now</a>   
+    </div>
+  </section>
+  <!--about setion-->   
+
+  <section class="about" id="about">
+  <h1 class="heading"><span>About</span> Us</h1>
+
+  <div class="row">
+    <!-- Dhinaca Bidix: Sawirka -->
+    <div class="image-container">
+      <img src="./flower.jpg" alt="About Us Flowers">
+      <h3>Best Flower Sellers</h3>
+    </div>
+
+    <!-- Dhinaca Midig: Qoraalka -->
+    <div class="content">
+      <h3>Why Choose Us?</h3>
+      <p>Bring Beauty And Happiness Into Your Home With Our Fresh, Colorful Flowers. Perfect For Birthdays, Gifts And Special Moments.</p>
+      <a href="#" class="btn">Learn More</a>
+    </div>
+  </div>
+</section>
+<!--products-->
+<section class="products" id="products">
+  <h1 class="heading">Our <span>Products</span></h1>
+
+  <div class="box-container">
+    <!-- Product 1 -->
+    <div class="box">
+      <div class="image">
+        <img src="./2img.jpg" alt="Fresh Red Rose Bouquet" />
+        <div class="icons">
+          <a href="#" class="fas fa-heart" aria-label="Add to wishlist"></a>
+          <a href="#" class="cart-btn">Add To Cart</a>
+          <a href="#" class="fas fa-share" aria-label="Share product"></a>
+        </div>
+      </div>
+      <div class="content">
+        <h3>Fresh Rose</h3>
+        <div class="price">$15.00</div>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="box">
+      <div class="image">
+        <img src="./1img.jpg" alt="Colorful Tulip Arrangement" />
+        <div class="icons">
+          <a href="#" class="fas fa-heart" aria-label="Add to wishlist"></a>
+          <a href="#" class="cart-btn">Add To Cart</a>
+          <a href="#" class="fas fa-share" aria-label="Share product"></a>
+        </div>
+      </div>
+      <div class="content">
+        <h3>Spring Tulips</h3>
+        <div class="price">$18.50</div>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="box">
+      <div class="image">
+        <img src="./3img.jpg" alt="Bright Yellow Sunflowers" />
+        <div class="icons">
+          <a href="#" class="fas fa-heart" aria-label="Add to wishlist"></a>
+          <a href="#" class="cart-btn">Add To Cart</a>
+          <a href="#" class="fas fa-share" aria-label="Share product"></a>
+        </div>
+      </div>
+      <div class="content">
+        <h3>Sunny Bouquet</h3>
+        <div class="price">$20.00</div>
+      </div>
+    </div>
+  </div> 
+  <div id="live-cart-status" style="margin: 15px 0; padding: 12px; border: 1px solid #e84393; border-radius: 6px; background: #fff;">
+    <strong>Cart:</strong>
+    <span>Tirada: <b id="cart-count">0</b></span> |
+    <span>Qiimaha guud: <b>$<span id="cart-total">0.00</span></b></span>
+    <ul id="cart-items" style="margin-top: 8px;"></ul>
+</div>
+</section>
+<!--contacts-->
+<section class="contact" id="contacts">
+    <h1 class="heading"><span>Contact</span> Us</h1>
+
+    <div class="row">
+        <form action="">
+            <input type="text" name="name" placeholder="Name (HAFSA)" class="box" required>
+            <input type="email" name="email" placeholder="Email (hafsahasan725@gmail.com)" class="box" required>
+            <input type="tel" name="phone" placeholder="Number (619037183)" class="box">
+            <textarea name="message" class="box" placeholder="Message" cols="30" rows="10" required></textarea>
+            <input type="submit" value="Send Message" class="btn">
+        </form>
+
+        <div class="image">
+            <img src="./roose(2).jpg" alt="Contact Flower Shop">
+        </div>
+    </div>
+</section>
+<!--footer-->
+<footer class="footer">
+    <div class="box-container">
+
+        <div class="box">
+            <h3>quick links</h3>
+            <a href="#home">home</a>
+            <a href="#about">about</a>
+            <a href="#products">products</a>
+            <a href="#contacts">contacts</a>
+        </div>
+
+        <div class="box">
+            <h3>extra links</h3>
+            <a href="#">my account</a>
+            <a href="#">my order</a>
+            <a href="#">my favorite</a>
+        </div>
+
+        <div class="box">
+            <h3>locations</h3>
+            <a href="#">mogadishu</a>
+            <a href="#">hargeisa</a>
+            <a href="#">garowe</a>
+            <a href="#">kismayo</a>
+        </div>
+
+        <div class="box">
+            <h3>contact info</h3>
+            <a href="#">+252 61 903 7183</a>
+            <a href="#">hafsahasan725@gmail.com</a>
+            <a href="#">mogadishu, somalia</a>
+        </div>
+
+    </div>
+
+    <div class="credit">
+        created by <span>flower shop</span> | all rights reserved
+    </div>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
