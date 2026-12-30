@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>gift store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>gift<span>love</span></h1>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#products">Produts</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-btn">
+      cart(<span id="cart-count">0</span>)
+    </button>
+  </header>
+  <section class="hero id"="Home">
+    <div>
+      <h2>make Every moment specil</h2>
+      <p>Beautiful gift for the people you love.</p>
+      <a href="#products"class="shop-btn">shop Now</a>
+    </div>
+  </section>
+
+  <section claas="Produts"id="Produts">
+    <h2>our gifts</h2>
+
+    <div class="Produts-containar">
+      
+      <div class="Produts">
+        <div class="Produts-image">gift</div>
+        <h3>gift Box</h3>
+        <p>$15</p>
+        <button onclick="addTocart()">Add to cart</button>
+      </div>
+      <div class="Produts">
+      <div class="Produt-image">Rose</div>
+      <h3>Rose Bouquet</h3>
+      <p>$20</p>
+      <button onclick="addTocart()"></button>
+      </div>
+      
+      <div class="Produt">
+        <div class="Produt-image">Teddy Bear</div>
+        <p>$25</p>
+        <button onclick="addTocart()"></button>
+      </div>
+      
+    </div>
+  </section>
+  <section class="About"id="About">
+    <h2>About Us</h2>
+    <p>We make Beautiful gift to bring happiness to your special moment.</p>
+  </section>
+
+  <section class="Contact" id="Contact">
+    <h2>Contact Us</h2>
+    <p>email:giftlove@exaple.com</p>
+
+    <footer>
+      <p>@ 2026 giftlove.all Rights reserved.</p>
+    </footer>
+
+  </section>
+
+</body>
+</html>
